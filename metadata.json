@@ -1,0 +1,8 @@
+{
+  "name": "Laporan Visit Sales Harian",
+  "description": "Form laporan harian sales (Visit, EC, SKU, Product Focus) yang terintegrasi dengan WhatsApp dan Spreadsheet lokal.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
